@@ -77,8 +77,8 @@
     "@shgysk8zer0/eslint-config": "^1.1.0",
     "@shgysk8zer0/http-server": "^1.1.2",
     "@shgysk8zer0/importmap": "^1.10.7",
-    "eslint": "^10.15.0",
-    "rollup": "^4.68.8"
+    "eslint": "^10.16.0",
+    "rollup": "^4.69.0"
   },
   "allowScripts": {
     "fsevents@2.3.3": true
