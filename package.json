@@ -76,9 +76,9 @@
     "@rollup/plugin-terser": "^1.1.0",
     "@shgysk8zer0/eslint-config": "^1.1.0",
     "@shgysk8zer0/http-server": "^1.1.2",
-    "@shgysk8zer0/importmap": "^1.10.7",
+    "@shgysk8zer0/importmap": "^1.10.8",
     "eslint": "^10.17.0",
-    "rollup": "^4.71.0"
+    "rollup": "^5.1.0"
   },
   "allowScripts": {
     "fsevents@2.3.3": true
